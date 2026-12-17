@@ -1,67 +1,93 @@
-# Shamsan Nasir
+![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:312E81,100:4338CA&height=200&section=header&text=Shamsan%20Nasir&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20CSE%20Graduate&descAlignY=60&descSize=17)
+
+<h3 align="center">Hey there! 👋 Welcome to my GitHub profile.</h3>
 
 <p align="center">
-  <img src="./assets/github-banner.png" alt="Shamsan Nasir - Full Stack Developer" width="100%" />
-</p>
-
-<h3 align="center">Full Stack Developer | CSE Graduate</h3>
-
-<p align="center">
-  Building web applications and exploring modern technologies.
+  I enjoy turning ideas into practical web applications and continuously learning new technologies along the way.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shamsan-Nasir">GitHub</a> •
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
-  <a href="YOUR_PORTFOLIO_URL">Portfolio</a> •
-  <a href="mailto:YOUR_EMAIL">Email</a>
+  <a href="https://github.com/Shamsan-Nasir">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Dhaka-Bangladesh-00875A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering graduate from BRAC University with a strong academic background and an interest in software development.
+I'm a Computer Science and Engineering graduate from **BRAC University**, where I graduated with a **CGPA of 3.91/4.00 and Highest Distinction**.
 
-I enjoy building web applications, learning modern development tools, and solving practical problems through technology. My current focus is on full-stack web development, particularly the JavaScript ecosystem.
+I'm currently working as a **Full Stack Developer Intern at Logic Gates Software Solutions**, gaining practical experience in developing web applications and working with modern technologies.
 
-- 💻 Currently working as a Full Stack Developer Intern.
-- ⚛️ Exploring modern React and Next.js development.
-- 🔧 Improving my backend development skills with Node.js, Express.js and TypeScript.
-- 🗄️ Learning more about database design and MongoDB.
-- 🚀 Working on practical projects to strengthen my software engineering skills.
+I enjoy exploring new tools, understanding how things work behind the scenes, and building projects that solve practical problems.
 
-## 🛠️ Technical Skills
+### 🌱 What I'm Currently Up To
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,tailwind,git,github,vscode&perline=7" />
+- 💼 Working as a Full Stack Developer Intern.
+- ⚛️ Exploring React.js and Next.js for modern frontend development.
+- 🔧 Strengthening my backend development skills with Node.js, Express.js and TypeScript.
+- 🗄️ Working with MongoDB and learning more about database design.
+- 🚀 Building and improving practical full-stack projects.
+- 📚 Continuously learning and improving my software development skills.
+
+## 💻 Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css" alt="Languages"/>
 </p>
 
-## 🌐 Connect With Me
+**Frontend Development**
 
-<p align="center">
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
-  <a href="YOUR_FACEBOOK_URL">Facebook</a> •
-  <a href="mailto:YOUR_EMAIL">Email</a>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="Frontend technologies"/>
 </p>
+
+**Backend & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend technologies"/>
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" alt="Development tools"/>
+</p>
+
+## 🚀 Featured Projects
+
+A few projects I've worked on:
+
+- 🌿 **Eco Compass** – A web development project focused on [explore the repository for details].
+- 🏠 **RentSnap** – A project exploring practical web application development.
+
+Feel free to explore my repositories for more!
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shamsan-Nasir&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shamsan-Nasir&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Shamsan-Nasir&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shamsan-Nasir&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shamsan-Nasir&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Shamsan-Nasir&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shamsan-Nasir&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shamsan-Nasir&theme=tokyo-night&hide_border=true" width="95%" alt="GitHub contribution activity"/>
 </p>
 
 ---
 
-<p align="center">
-  Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-</p>
+## 🤝 Let's Connect!
+
+I'm always happy to connect with fellow developers, exchange ideas, and learn from others.
+
+\<p align="center">   \<a href="[https://github.com/Shamsan-Nasir](https://github.com/Shamsan-Nasir)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/shamsan-nasir-3b1613402/](https://www.linkedin.com/in/shamsan-nasir-3b1613402/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   \<i>Thanks for stopping by! Have a great day. 😊\</i> \</p>
