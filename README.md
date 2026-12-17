@@ -88,6 +88,12 @@ Feel free to explore my repositories for more!
 
 I'm always happy to connect with fellow developers, exchange ideas, and learn from others.
 
-\<p align="center">   \<a href="[https://github.com/Shamsan-Nasir](https://github.com/Shamsan-Nasir)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/shamsan-nasir-3b1613402/](https://www.linkedin.com/in/shamsan-nasir-3b1613402/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<p align="center">   \<a href="[https://github.com/Shamsan-Nasir](https://github.com/Shamsan-Nasir)">     
+  <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   
+</a>   
+  <a href="[https://www.linkedin.com/in/shamsan-nasir-3b1613402/](https://www.linkedin.com/in/shamsan-nasir-3b1613402/)">     
+  <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   
+</a> 
+</p>
 
 \<p align="center">   \<i>Thanks for stopping by! Have a great day. 😊\</i> \</p>
