@@ -75,12 +75,19 @@ I enjoy turning ideas into functional applications, creating intuitive user expe
 
 <!-- PROJECTS -->
 
-## 🚀 Projects
+ 
+
+
+
+## 🚀  Projects
 
 I use personal projects to explore technologies, apply what I learn, and solve practical problems.
 
-- 🌿 **Eco Compass**
-- 🏠 **RentSnap**
+| Project | Description | Links |
+|---------|-------------|-------|
+| RentSnap | Multi-tenant rental management SaaS with automated deployment | [Repository](https://github.com/Shamsan-Nasir/RentSnap) · [Live Demo](https://rentsnap.getlogicgate.com) |
+| EventHive | REST API for event management and ticket reservations | [Repository](https://github.com/Shamsan-Nasir/EventHive-Learning-Project-) · [Live API](https://next-level-assignment-2-eventhive.onrender.com) |
+| Eco Compass | Eco-adventure exploration platform built with React and Firebase | [Repository](https://github.com/Shamsan-Nasir/Eco-Compass) · [Live Demo](https://ecocompass-197d6.web.app/) |
 
 Explore my pinned repositories to see their functionality, implementation, and technologies.
 
